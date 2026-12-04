@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#050b18" />
+  <meta name="color-scheme" content="dark" />
+  <meta property="og:site_name" content="Digital Portfolio" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 64 64%27%3E%3Crect width=%2764%27 height=%2764%27 rx=%2714%27 fill=%27%23050b18%27/%3E%3Ctext x=%2732%27 y=%2744%27 font-size=%2740%27 text-anchor=%27middle%27 fill=%27%2300d4ff%27 font-family=%27Arial%27%3ES%3C/text%3E%3C/svg%3E" />
+  <meta name="description" content="The personal portfolio of Srujan, an AI & Technology Enthusiast exploring Artificial Intelligence, Machine Learning and Defence Technology." />
+  <meta property="og:title" content="Srujan | Digital Portfolio" />
+  <meta property="og:description" content="Explore Srujan’s projects, technical skills and learning journey in AI and Defence Technology." />
+  <meta property="og:type" content="website" />
+  <title>Srujan | Digital Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Orbitron:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <a class="skip-link" href="#home">SKIP TO PORTFOLIO CONTENT</a>
+  <div class="reading-progress" id="readingProgress" aria-hidden="true"><span></span></div>
+  <div class="ambient ambient-one"></div>
+  <div class="ambient ambient-two"></div>
+  <div class="star-field" aria-hidden="true"></div>
+
+  <header class="topbar">
+    <a class="brand" href="#home"><span class="brand-mark" data-initials>S</span><span><span data-initials>S</span><span class="blue">.SPACE</span></span></a>
+    <div class="topbar-label"><span class="status-dot"></span> PERSONAL PORTFOLIO / 2026</div>
+  </header>
+
+  <main>
+    <section class="intro-screen" id="intro">
+      <div class="eyebrow"><span class="eyebrow-line"></span> A DIGITAL INTRODUCTION</div>
+      <h1>WELCOME TO<br><span class="gradient-text">MY UNIVERSE.</span></h1>
+      <p class="intro-copy">A space where technology, creativity and curiosity come together.</p>
+      <div class="profile-area">
+        <p class="choose-label">SELECT YOUR PROFILE</p>
+        <button class="profile-card" id="profileButton" type="button" aria-label="Select portfolio profile">
+          <span class="avatar"><span class="avatar-core" data-initials>S</span><span class="avatar-orbit orbit-a"></span><span class="avatar-orbit orbit-b"></span></span>
+          <span class="profile-name" id="profileName">YOUR NAME</span>
+          <span class="profile-role" id="profileRole">AIML Student</span>
+          <span class="select-indicator">↗</span>
+        </button>
+      </div>
+      <button class="enter-button" id="enterButton" type="button"><span>ENTER PORTFOLIO</span><span class="button-arrow">→</span></button>
+      <p class="hint">Your digital story starts here.</p>
+    </section>
+
+    <section class="home-screen hidden" id="home">
+      <nav class="main-nav" aria-label="Main navigation">
+        <a class="nav-logo" href="#home">S<span>.</span></a>
+        <div class="nav-links">
+          <a class="active" href="#home">HOME</a>
+          <a href="#about">ABOUT</a>
+          <a href="#skills">SKILLS</a>
+          <a href="#projects">PROJECTS</a>
+          <a href="#achievements">MILESTONES</a>
+          <a href="#contact">CONTACT</a>
+        </div>
+        <a class="nav-cta" href="#contact">LET'S CONNECT <span>↗</span></a>
+      </nav>
+
+      <div class="hero-layout" id="home-top">
+        <div class="hero-copy">
+          <div class="eyebrow left"><span class="status-dot"></span> AI & TECHNOLOGY ENTHUSIAST • AIML STUDENT</div>
+          <p class="hero-kicker">HELLO, WORLD. I'M</p>
+          <h2 class="hero-title"><span id="heroNameFirst">YOUR</span><br><span class="gradient-text"><span id="heroNameLast">NAME</span><span class="cursor">_</span></span></h2>
+          <p class="hero-description" id="heroDescription">I'm Srujan. A curious mind, an aspiring AI engineer, and a technology enthusiast building ideas into reality.</p>
+          <div class="hero-actions">
+            <a class="primary-button" href="#projects">EXPLORE MY WORK <span>→</span></a>
+            <a class="text-button" href="#about">DISCOVER MY STORY <span>↗</span></a>
+          </div>
+          <div class="hero-meta">
+            <div><span class="meta-number">02</span><span class="meta-label">YEAR OF STUDY</span></div>
+            <div><span class="meta-number">AI + ML</span><span class="meta-label">FIELD OF STUDY</span></div>
+          </div>
+        </div>
+
+        <div class="hero-visual" aria-label="Abstract blue futuristic orbital artwork">
+          <div class="visual-label label-top">DIGITAL<br>DIMENSION <span>01 / 04</span></div>
+          <div class="planet planet-main"><div class="planet-shine"></div><div class="planet-continent"></div></div>
+          <div class="planet-ring ring-one"></div><div class="planet-ring ring-two"></div>
+          <div class="orbit-dot dot-one"></div><div class="orbit-dot dot-two"></div><div class="orbit-dot dot-three"></div>
+          <div class="visual-cross cross-one">+</div><div class="visual-cross cross-two">+</div>
+          <div class="visual-caption">CREATIVITY // TECHNOLOGY // FUTURE</div>
+        </div>
+      </div>
+
+      <div class="home-bottom">
+        <span>SCROLL TO EXPLORE <span class="scroll-line"></span></span>
+        <span>INDIA <span class="bottom-separator">/</span> ALWAYS LEARNING</span>
+      </div>
+
+      <section class="content-section about-section" id="about">
+        <div class="section-heading">
+          <span class="section-index">01 / ABOUT ME</span>
+          <h2>THE PERSON<br><span>BEHIND THE CODE.</span></h2>
+          <p>A little introduction to my academic journey and interests.</p>
+        </div>
+        <div class="about-grid">
+          <article class="about-card about-main-card">
+            <span class="card-kicker">MY INTRODUCTION</span>
+            <h3>Curiosity drives<br><span>what I create.</span></h3>
+            <p>I'm Srujan, an AI & Technology Enthusiast and an AIML student at Sri Siddhartha Institute of Technology. I'm an aspiring AI engineer, building ideas into reality through programming and hands-on projects. My interests are Artificial Intelligence & Machine Learning and Defence Technology.</p>
+            <div class="about-tags"><span>AI & MACHINE LEARNING</span><span>DEFENCE TECHNOLOGY</span><span>BUILDING</span></div>
+          </article>
+          <article class="about-card education-card">
+            <span class="card-kicker">EDUCATION</span>
+            <div class="education-icon">⌘</div>
+            <h3>Sri Siddhartha<br>Institute of Technology</h3>
+            <p>Artificial Intelligence and Machine Learning</p>
+            <div class="education-status"><span class="status-dot"></span> 2nd Year • 3rd Semester</div>
+          </article>
+        </div>
+      </section>
+
+      <section class="content-section skills-section" id="skills">
+        <div class="section-heading">
+          <span class="section-index">02 / SKILLS UNIVERSE</span>
+          <h2>TOOLS I'M<br><span>LEARNING TO MASTER.</span></h2>
+          <p>My current technical foundation. This section can grow as I learn more.</p>
+        </div>
+        <div class="skills-grid">
+          <article class="skill-card"><span class="skill-number">01</span><div class="skill-icon">C</div><h3>C</h3><p>Programming language</p><span class="skill-line"></span></article>
+          <article class="skill-card"><span class="skill-number">02</span><div class="skill-icon html-icon">5</div><h3>HTML</h3><p>Web structure</p><span class="skill-line"></span></article>
+          <article class="skill-card"><span class="skill-number">03</span><div class="skill-icon python-icon">Py</div><h3>Python</h3><p>Programming language</p><span class="skill-line"></span></article>
+          <article class="skill-card"><span class="skill-number">04</span><div class="skill-icon css-icon">3</div><h3>CSS</h3><p>Web styling</p><span class="skill-line"></span></article>
+        </div>
+        <div class="skills-note"><span class="status-dot"></span> SKILLS UNIVERSE — MORE SKILLS WILL BE ADDED AS I LEARN.</div>
+      </section>
+
+      <section class="content-section projects-section" id="projects">
+        <div class="section-heading">
+          <span class="section-index">03 / PROJECTS</span>
+          <h2>IDEAS INTO<br><span>REALITY.</span></h2>
+          <p>A collection of projects I've worked on while learning and building.</p>
+        </div>
+        <div class="projects-grid">
+          <article class="project-card">
+            <div class="project-art radar-art" aria-hidden="true"><div class="radar-sweep"></div><span class="radar-center"></span><i class="radar-blip blip-one"></i><i class="radar-blip blip-two"></i><i class="radar-blip blip-three"></i><span class="radar-label">RADAR // SCAN</span></div>
+            <div class="project-info"><span class="project-type">PROJECT 01 • DETECTION SYSTEM</span><h3>Radar Detection System</h3><p>An academic project exploring radar-style object detection and presenting detection results through a web interface.</p><div class="project-tags"><span>Python</span><span>Machine Learning</span><span>Flask</span></div></div>
+          </article>
+          <article class="project-card">
+            <div class="project-art flash-art" aria-hidden="true"><div class="flash-card-shape card-back"></div><div class="flash-card-shape card-front"><span>Q</span><b>LEARN<br>&amp; RECALL</b></div><span class="flash-spark">✦</span><span class="flash-label">FLASHCARDS</span></div>
+            <div class="project-info"><span class="project-type">PROJECT 02 • STUDY TOOL</span><h3>Flashcard Web App</h3><p>A browser-based study tool designed to help learners revise topics using question-and-answer flashcards.</p><div class="project-tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div></div>
+          </article>
+          <article class="project-card">
+            <div class="project-art quiz-art" aria-hidden="true"><div class="quiz-window"><span class="quiz-dots">● ● ●</span><b>QUICK QUIZ</b><span class="quiz-option selected-option">A. Start learning</span><span class="quiz-option">B. Keep exploring</span><span class="quiz-progress"><i></i></span></div><span class="quiz-score">+10</span></div>
+            <div class="project-info"><span class="project-type">PROJECT 03 • INTERACTIVE GAME</span><h3>Quiz Game Website</h3><p>An interactive quiz experience where users answer questions, test their knowledge and view their results.</p><div class="project-tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div></div>
+          </article>
+        </div>
+      </section>
+
+      <section class="content-section achievements-section" id="achievements">
+        <div class="section-heading">
+          <span class="section-index">04 / ACHIEVEMENTS & CERTIFICATIONS</span>
+          <h2>EVERY STEP<br><span>IS PROGRESS.</span></h2>
+          <p>A space to showcase learning milestones, completed courses and achievements as my journey grows.</p>
+        </div>
+        <div class="achievement-grid">
+          <article class="achievement-card milestone-card">
+            <div class="achievement-symbol">✦</div>
+            <span class="achievement-label">BUILDING & CREATING</span>
+            <h3>Learning through<br><span>real projects.</span></h3>
+            <p>Exploring programming and web development by building projects, including a radar detection system, flashcard app and quiz game.</p>
+            <span class="achievement-status"><i></i> IN PROGRESS</span>
+          </article>
+          <article class="achievement-card certificate-card">
+            <div class="achievement-symbol">◇</div>
+            <span class="achievement-label">CERTIFICATIONS</span>
+            <h3>Knowledge worth<br><span>sharing.</span></h3>
+            <p>Course certificates and verified credentials will be displayed here as they are completed.</p>
+            <span class="achievement-status pending-status"><i></i> TO BE UPDATED</span>
+          </article>
+          <article class="achievement-card award-card">
+            <div class="achievement-symbol">◎</div>
+            <span class="achievement-label">AWARDS & RECOGNITION</span>
+            <h3>Milestones<br><span>along the way.</span></h3>
+            <p>Academic achievements, event participation and recognitions can be added here when available.</p>
+            <span class="achievement-status pending-status"><i></i> TO BE UPDATED</span>
+          </article>
+        </div>
+        <div class="achievement-footnote"><span class="status-dot"></span> THIS SECTION WILL GROW WITH EVERY NEW SKILL, COURSE AND MILESTONE.</div>
+      </section>
+
+      <section class="content-section contact-section" id="contact">
+        <div class="section-heading">
+          <span class="section-index">05 / CONTACT</span>
+          <h2>LET'S CREATE<br><span>SOMETHING GREAT.</span></h2>
+          <p>Have an idea, a project, or an opportunity to share? I'd be glad to connect.</p>
+        </div>
+        <div class="contact-layout">
+          <article class="contact-message">
+            <span class="contact-orbit-mark" aria-hidden="true">S<span>.</span></span>
+            <span class="card-kicker">OPEN TO LEARNING & COLLABORATION</span>
+            <h3>Every great idea<br><span>starts with a conversation.</span></h3>
+            <p>I'm continuing to learn, build projects and explore AI and Defence Technology. Connect with me through email, GitHub or LinkedIn.</p>
+            <div class="contact-status"><span class="status-dot"></span> BUILDING • LEARNING • CONNECTING</div>
+          </article>
+          <div class="contact-channels">
+            <a class="contact-channel is-disabled" id="emailLink" href="#contact"><span class="channel-icon">✉</span><div><span class="channel-label">EMAIL</span><strong id="emailLabel">srujansru077@gmail.com</strong><small>Send me an email.</small></div><span class="channel-arrow">↗</span></a>
+            <a class="contact-channel is-disabled" id="githubLink" href="#contact"><span class="channel-icon">⌘</span><div><span class="channel-label">GITHUB</span><strong id="githubLabel">View GitHub profile</strong><small>Explore my projects and code.</small></div><span class="channel-arrow">↗</span></a>
+            <a class="contact-channel is-disabled" id="linkedinLink" href="#contact"><span class="channel-icon">in</span><div><span class="channel-label">LINKEDIN</span><strong id="linkedinLabel">View LinkedIn profile</strong><small>Connect with me professionally.</small></div><span class="channel-arrow">↗</span></a>
+            <p class="contact-note">EDIT YOUR DETAILS IN THE PORTFOLIO PROFILE SETTINGS AT THE TOP OF script.js.</p>
+          </div>
+        </div>
+      </section>
+
+      <button class="back-to-top" id="backToTop" type="button" aria-label="Back to top">↑</button>
+      <button class="back-button" id="backButton" type="button">← BACK TO PROFILE INTRO</button>
+    </section>
+  </main>
+
+  <footer class="footer"><span>DESIGNED TO EXPLORE WHAT'S POSSIBLE</span><span>© <span id="currentYear">2026</span> <span data-full-name>YOUR NAME</span>. ALL RIGHTS RESERVED.</span></footer>
+  <script src="script.js"></script>
+</body>
+</html>
